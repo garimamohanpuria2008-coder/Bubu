@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Love 🖤🌹</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=DM+Serif+Display&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:
+    radial-gradient(circle at 50% 20%,#55131c 0%,#21070b 35%,#080203 80%);
+    color:#f5d9d9;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* 🌹 FALLING ROSES */
+
+.rose{
+    position:fixed;
+    top:-60px;
+    z-index:20;
+    pointer-events:none;
+    animation:fall linear infinite;
+    filter:drop-shadow(0 0 8px rgba(255,0,40,.5));
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-60px) rotate(0deg);
+        opacity:0;
+    }
+    15%{
+        opacity:.9;
+    }
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ✨ STARS */
+
+.star{
+    position:fixed;
+    color:#fff;
+    font-size:5px;
+    opacity:.7;
+    animation:twinkle 2s infinite alternate;
+    z-index:0;
+}
+
+@keyframes twinkle{
+    from{opacity:.2;transform:scale(.7)}
+    to{opacity:1;transform:scale(1.3)}
+}
+
+/* 💗 GLOWING HEARTS */
+
+.glow-heart{
+    position:absolute;
+    z-index:5;
+    color:#ff405c;
+    font-size:30px;
+    text-shadow:
+    0 0 5px #ff6378,
+    0 0 15px #ff193d,
+    0 0 35px #c9002b;
+    animation:heartPulse 1.7s infinite ease-in-out;
+}
+
+.h1{top:10%;left:6%}
+.h2{top:18%;right:6%;animation-delay:.3s}
+.h3{top:45%;left:2%;font-size:20px;animation-delay:.7s}
+.h4{top:50%;right:2%;font-size:23px;animation-delay:1s}
+.h5{bottom:12%;left:12%;font-size:18px;animation-delay:.5s}
+.h6{bottom:10%;right:12%;font-size:18px;animation-delay:1.1s}
+
+@keyframes heartPulse{
+    0%,100%{
+        transform:scale(.85);
+        opacity:.55;
+    }
+    50%{
+        transform:scale(1.3);
+        opacity:1;
+    }
+}
+
+/* 🎵 MUSIC BUTTON */
+
+.music-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    border:1px solid #c94b60;
+    background:linear-gradient(145deg,#7d1228,#28050b);
+    color:#ffdfe3;
+    font-size:23px;
+    cursor:pointer;
+    z-index:100;
+    box-shadow:
+    0 0 15px rgba(220,20,55,.35),
+    0 0 35px rgba(160,0,30,.25);
+    transition:.3s;
+}
+
+.music-btn:hover{
+    transform:scale(1.08);
+}
+
+.music-playing{
+    animation:musicGlow 1.2s infinite alternate;
+}
+
+@keyframes musicGlow{
+    from{
+        box-shadow:0 0 10px rgba(220,20,55,.3);
+    }
+    to{
+        box-shadow:
+        0 0 20px rgba(255,40,70,.7),
+        0 0 40px rgba(200,0,35,.5);
+    }
+}
+
+/* MAIN */
+
+.container{
+    width:100%;
+    max-width:880px;
+    margin:auto;
+    padding:30px 15px 60px;
+    position:relative;
+    z-index:2;
+}
+
+.card{
+    position:relative;
+    overflow:hidden;
+    border-radius:35px;
+    background:
+    linear-gradient(
+        145deg,
+        rgba(90,12,24,.88),
+        rgba(18,3,7,.94)
+    );
+    border:1px solid rgba(190,48,67,.45);
+    box-shadow:
+    0 0 30px rgba(190,0,35,.18),
+    0 30px 90px rgba(0,0,0,.7);
+}
+
+/* HEADER */
+
+.top{
+    text-align:center;
+    padding:55px 20px 35px;
+}
+
+.pre-title{
+    font-family:'Cinzel',serif;
+    font-size:11px;
+    letter-spacing:5px;
+    color:#d58b92;
+    text-transform:uppercase;
+}
+
+h1{
+    font-family:'DM Serif Display',serif;
+    font-size:clamp(48px,11vw,82px);
+    font-weight:400;
+    color:#f7dddd;
+    margin:10px 0;
+    text-shadow:
+    0 0 12px rgba(255,60,80,.45),
+    0 0 35px rgba(150,0,20,.45);
+}
+
+.name{
+    font-family:'Cinzel',serif;
+    font-size:20px;
+    color:#d46a76;
+    letter-spacing:2px;
+}
+
+.subtitle{
+    margin-top:12px;
+    font-size:13px;
+    color:#b98c91;
+}
+
+/* TEDDY */
+
+.teddy-box{
+    position:relative;
+    padding:5px 18px 15px;
+    text-align:center;
+}
+
+.teddy-box img{
+    width:100%;
+    max-width:780px;
+    display:block;
+    margin:auto;
+    border-radius:25px;
+    border:1px solid rgba(221,78,98,.35);
+    box-shadow:
+    0 0 25px rgba(160,0,30,.28),
+    0 20px 55px rgba(0,0,0,.55);
+}
+
+/* DIVIDER */
+
+.divider{
+    text-align:center;
+    padding:18px;
+    color:#9f3b49;
+    font-size:20px;
+    letter-spacing:8px;
+}
+
+/* VIDEO */
+
+.video-section{
+    text-align:center;
+    padding:25px 20px 15px;
+}
+
+.video-section h2{
+    font-family:'DM Serif Display',serif;
+    font-size:34px;
+    font-weight:400;
+    color:#f0cfd2;
+    margin-bottom:20px;
+}
+
+.video-box{
+    max-width:680px;
+    margin:auto;
+    border-radius:24px;
+    overflow:hidden;
+    background:#000;
+    border:1px solid rgba(190,50,70,.5);
+    box-shadow:
+    0 0 25px rgba(180,0,30,.2),
+    0 20px 50px rgba(0,0,0,.6);
+}
+
+.video-box video{
+    width:100%;
+    display:block;
+    max-height:500px;
+}
+
+.video-text{
+    margin:15px auto 0;
+    max-width:560px;
+    font-size:13px;
+    line-height:1.8;
+    color:#ad8589;
+}
+
+/* MESSAGE */
+
+.message{
+    text-align:center;
+    padding:45px 25px 20px;
+}
+
+.message h2{
+    font-family:'DM Serif Display',serif;
+    font-size:35px;
+    font-weight:400;
+    color:#f1d1d3;
+    margin-bottom:18px;
+}
+
+.message p{
+    max-width:650px;
+    margin:auto;
+    font-size:15px;
+    line-height:2;
+    color:#c6a5a8;
+}
+
+/* BUTTON */
+
+.surprise{
+    text-align:center;
+    padding:30px 20px 45px;
+}
+
+.surprise button{
+    border:1px solid #b83d50;
+    padding:14px 30px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#8e182d,#450914);
+    color:#ffe5e7;
+    font-family:'Poppins',sans-serif;
+    font-size:14px;
+    cursor:pointer;
+    box-shadow:0 0 20px rgba(180,0,35,.25);
+    transition:.35s;
+}
+
+.surprise button:hover{
+    transform:translateY(-3px) scale(1.04);
+}
+
+/* LOVE NOTE */
+
+.hidden{
+    display:none;
+}
+
+.love-note{
+    max-width:650px;
+    margin:25px auto 0;
+    padding:28px;
+    border-radius:22px;
+    background:
+    linear-gradient(
+        145deg,
+        rgba(91,15,27,.65),
+        rgba(20,3,7,.85)
+    );
+    border:1px solid rgba(190,55,72,.4);
+    color:#dcb9bd;
+    line-height:2;
+    animation:appear .8s ease;
+}
+
+.love-note b{
+    font-family:'Cinzel',serif;
+    color:#ed9ca5;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* FOOTER */
+
+.footer{
+    text-align:center;
+    padding:0 20px 35px;
+    font-family:'Cinzel',serif;
+    font-size:11px;
+    letter-spacing:2px;
+    color:#75464d;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    .container{
+        padding:15px 9px 40px;
+    }
+
+    .card{
+        border-radius:25px;
+    }
+
+    .top{
+        padding:42px 15px 30px;
+    }
+
+    .teddy-box{
+        padding:5px 9px 10px;
+    }
+
+    .glow-heart{
+        font-size:22px;
+    }
+
+    .message h2,
+    .video-section h2{
+        font-size:28px;
+    }
+
+    .message p{
+        font-size:14px;
+    }
+
+    .music-btn{
+        width:52px;
+        height:52px;
+        right:15px;
+        bottom:15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌹 FALLING ROSES -->
+
+<div class="rose" style="left:5%;animation-duration:8s;font-size:22px;">🌹</div>
+<div class="rose" style="left:17%;animation-duration:11s;animation-delay:2s;font-size:17px;">🥀</div>
+<div class="rose" style="left:29%;animation-duration:9s;animation-delay:1s;font-size:20px;">🌹</div>
+<div class="rose" style="left:43%;animation-duration:12s;animation-delay:4s;font-size:18px;">🥀</div>
+<div class="rose" style="left:58%;animation-duration:8s;animation-delay:3s;font-size:22px;">🌹</div>
+<div class="rose" style="left:73%;animation-duration:10s;animation-delay:1s;font-size:18px;">🥀</div>
+<div class="rose" style="left:89%;animation-duration:9s;animation-delay:5s;font-size:21px;">🌹</div>
+
+
+<!-- ✨ STARS -->
+
+<div class="star" style="top:8%;left:12%">✦</div>
+<div class="star" style="top:17%;left:78%">✦</div>
+<div class="star" style="top:32%;left:22%">✧</div>
+<div class="star" style="top:45%;left:88%">✦</div>
+<div class="star" style="top:65%;left:8%">✧</div>
+<div class="star" style="top:78%;left:82%">✦</div>
+
+
+<!-- 🎵 MUSIC -->
+
+<audio id="birthdaySong" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<button
+    class="music-btn"
+    id="musicBtn"
+    onclick="toggleMusic()">
+    🎵
+</button>
+
+
+<div class="container">
+
+<div class="card">
+
+    <!-- HEADER -->
+
+    <div class="top">
+
+        <div class="pre-title">
+            A little piece of my heart
+        </div>
+
+        <h1>
+            Happy Birthday
+        </h1>
+
+        <div class="name">
+            My Love 🖤🌹
+        </div>
+
+        <div class="subtitle">
+            In a world full of stories, I'd still choose ours.
+        </div>
+
+    </div>
+
+
+    <!-- TEDDY -->
+
+    <div class="teddy-box">
+
+        <div class="glow-heart h1">♥</div>
+        <div class="glow-heart h2">♡</div>
+        <div class="glow-heart h3">♥</div>
+        <div class="glow-heart h4">♡</div>
+        <div class="glow-heart h5">♥</div>
+        <div class="glow-heart h6">♡</div>
+
+        <img
+            src="photo.jpg"
+            alt="White teddy giving flowers to brown teddy">
+
+    </div>
+
+
+    <div class="divider">
+        ✦ ♥ ✦
+    </div>
+
+
+    <!-- VIDEO -->
+
+    <div class="video-section">
+
+        <h2>
+            Cute Bubu and me...
+        </h2>
+
+        <div class="video-box">
+
+            <video controls playsinline>
+
+                <source
+                    src="video.mp4"
+                    type="video/mp4">
+
+                Your browser does not support this video.
+
+            </video>
+
+        </div>
+
+        <p class="video-text">
+            Some moments deserves to create 🖤
+        </p>
+
+    </div>
+
+
+    <div class="divider">
+        ✦ 🌹 ✦
+    </div>
+
+
+    <!-- MESSAGE -->
+
+    <div class="message">
+
+        <h2>
+            You are my favourite chapter ♡
+        </h2>
+
+        <p>
+
+            If life were a fictional story,
+            I'd still want you to be the person
+            standing beside me in every chapter.
+
+            <br><br>
+
+            You make ordinary moments feel magical,
+            random laughs feel like memories,
+            and somehow make my world feel
+            a little warmer.
+
+            <br><br>
+
+            So today, I just want you to know
+            how incredibly special you are to me. 🥀
+
+        </p>
+
+    </div>
+
+
+    <!-- SECRET -->
+
+    <div class="surprise">
+
+        <button onclick="showLove()">
+            🖤 Open Your Secret
+        </button>
+
+        <div id="note" class="love-note hidden">
+
+            <b>
+                A secret meant only for you… 🌹
+            </b>
+
+            <br><br>
+
+            Out of all the people in this huge world,
+            somehow our paths crossed.
+
+            And honestly?
+
+            That's one of my favourite things
+            life has ever written into my story.
+
+            <br><br>
+
+            Happy Birthday to my Sweetheart 🖤
+
+            <br><br>
+
+            May this new chapter of your life
+            be filled with happiness,
+            dreams coming true,
+            and countless reasons to smile. I love you itna saraa
+
+            <br><br>
+
+            <span style="color:#d95c6d;">
+                Forever a little piece of my heart. ♥
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        Written under the moonlight • With love 🌙🌹just joking baby..
+    </div>
+
+</div>
+</div>
+
+
+<script>
+
+/* 🎵 MUSIC */
+
+const song = document.getElementById("birthdaySong");
+const musicBtn = document.getElementById("musicBtn");
+
+function toggleMusic(){
+
+    if(song.paused){
+
+        song.play();
+
+        musicBtn.innerHTML = "⏸️";
+        musicBtn.classList.add("music-playing");
+
+    }else{
+
+        song.pause();
+
+        musicBtn.innerHTML = "🎵";
+        musicBtn.classList.remove("music-playing");
+
+    }
+
+}
+
+
+/* 🖤 SECRET MESSAGE */
+
+function showLove(){
+
+    const note =
+        document.getElementById("note");
+
+    const button =
+        document.querySelector(".surprise button");
+
+    note.classList.toggle("hidden");
+
+    if(!note.classList.contains("hidden")){
+
+        button.innerHTML =
+        "🌹 Keep this secret";
+
+    }else{
+
+        button.innerHTML =
+        "🖤 Open Your Secret";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
